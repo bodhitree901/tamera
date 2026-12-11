@@ -1,0 +1,13 @@
+{
+  "name": "Tamera",
+  "short_name": "Tamera",
+  "description": "Channels, threads and private messages for the Tamera community.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F6F4EF",
+  "theme_color": "#F6F4EF",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
