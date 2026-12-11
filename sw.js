@@ -1,5 +1,5 @@
 ﻿// Minimal service worker: lets the app install to the home screen and open offline.
-const CACHE = 'tamera-1796958767';
+const CACHE = 'tamera-1796959359';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './manifest.webmanifest', './icon.svg'])));
